@@ -119,7 +119,6 @@ export const bladesRollModifierList = {
   advanced_prototype: {
     name: 'BITD.AbilityUpgrade.AdvancedPrototypeTitle',
     rollTypes: ['actionRoll', 'groupAction'],
-    dice: 1,
     effect: 1
   },
   forgettable: {
